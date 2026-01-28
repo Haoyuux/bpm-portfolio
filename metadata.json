@@ -1,0 +1,9 @@
+
+{
+  "name": "Blaise Pascal Mercado - Portfolio",
+  "description": "A high-end, award-winning developer portfolio for Blaise Pascal Mercado, featuring smooth animations, interactive project cards, and professional full-stack expertise.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
